@@ -1,9 +1,10 @@
 # _How to Set Up Dev Tools to Work With Git and Github_
 
 ## Step-by-step guide
-**One Time SSH Set Up\_**
+**_One Time SSH Set Up_**
 
 > **How Many SSH Keys**
+> 
 > You need to add an ssh key to Github for use in validation. If you work on various machines, one option is to have the same key on all of them. In that case, you need to copy the private and public versions of that key to all other machines you want to work with. The downside of this approach is that you’ll need to do this copy again to all machines, if any one of those machines are lost or stolen. A paranoid sysadmin would probably delete all of them anyway, even if you use different keys on different machines, not trusting you kept straight which key belongs to which machine. In any case, you should create a _separate_ key for Github only, because if  this key is compromised you don’t want to have to replace it everywhere else you might use it.
 
 1. On your primary dev machine (likely a Mac) generate an `ssh key`. The sample below generates a key named `id_rsa`. If you already have one with that name, add the optional flag and _output-filename_:
@@ -35,7 +36,7 @@ _**Setting Up Git for Visual Studio Code**_
 	}
 	```
 2. For the first installation of VS Code, go to  Github & choose **Settings**. Then choose **Personal Access Tokens**. Create a new token for VS Code and give it all permissions and click **Generate Token**. Make sure to copy the token and store it in 1Password. If you have already created it, copy it from 1Password.
-3. In VS Code, install the _Visual Studio Github Support_ extension. Then from the menu choose **View → Command Palette** and then choose the command _Github: Set Personal Access Token._ Paste in the token you copied in previous step.
+3. In VS Code, install the _Visual Studio Github Support_ extension. Then from the menu choose **View → Command Palette** and then choose the command _Github: Set Personal Access Token_. Paste in the token you copied in previous step.
 4. Install the _gitignore_ VS Code extension.
 
 
