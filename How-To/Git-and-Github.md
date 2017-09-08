@@ -1,6 +1,7 @@
-# _How to Set Up Dev Tools to Work With Git and Github_
+# How to Configure and Work with  Git and Github
+## How to Set Up Dev Tools to Work With Git and Github
 
-## Step-by-step guide
+### **Step-by-step guide**
 **_One Time SSH Set Up_**
 
 > **How Many SSH Keys**
@@ -28,7 +29,7 @@
 3. On Windows, set the console to be `ConsoleZ` and adjust its settings according to the instructions [here][2].
 
 _**Setting Up Git for Visual Studio Code**_
-1. Go to Configure Settings and find the "git.path" setting. Add the following definition:
+1. First install Visual Studio Code and all its extensions as described [here][3]. Go to Configure Settings and find the "git.path" setting. Add the following definition:
 	``` 
 	{
 	    "git.path": "C:\\Program Files\\Git\\bin" # on Windows
@@ -37,22 +38,22 @@ _**Setting Up Git for Visual Studio Code**_
 	```
 2. For the first installation of VS Code, go to  Github & choose **Settings**. Then choose **Personal Access Tokens**. Create a new token for VS Code and give it all permissions and click **Generate Token**. Make sure to copy the token and store it in 1Password. If you have already created it, copy it from 1Password.
 3. In VS Code, install the _Visual Studio Github Support_ extension. Then from the menu choose **View → Command Palette** and then choose the command _Github: Set Personal Access Token_. Paste in the token you copied in previous step.
-4. Install the _gitignore_ VS Code extension.
-
+4. You will also need this token to set up the VS Sync Settings extension.
 
 ## Related Links
 
 Link | Description
 ---|---
-[Mastering Markdown][3] | Mastering Markdown Guide
-[Git Credential Manager for Windows][4]| Git Credential Manager for Windows Github and Doco
-[Visual Studio Code Github Support][5] | Visual Studio Code Github Support Description in VS Marketplace
-[RStudio and Github][6] | Rstudio and Github Guide
+[Mastering Markdown][4] | Mastering Markdown Guide
+[Git Credential Manager for Windows][5]| Git Credential Manager for Windows Github and Doco
+[Visual Studio Code Github Support][6] | Visual Studio Code Github Support Description in VS Marketplace
+[RStudio and Github][7] | Rstudio and Github Guide
 
 
 [1]:	https://desktop.github.com/
 [2]:	http://haacked.com/archive/2015/10/29/git-shell/
-[3]:	https://guides.github.com/features/mastering-markdown/
-[4]:	https://github.com/Microsoft/Git-Credential-Manager-for-Windows
-[5]:	http://433b8523a98ac4b0920e64c086e711f90dc4f095/
-[6]:	https://www.r-bloggers.com/rstudio-and-github/
+[3]:	VSCode
+[4]:	https://guides.github.com/features/mastering-markdown/
+[5]:	https://github.com/Microsoft/Git-Credential-Manager-for-Windows
+[6]:	http://433b8523a98ac4b0920e64c086e711f90dc4f095/
+[7]:	https://www.r-bloggers.com/rstudio-and-github/

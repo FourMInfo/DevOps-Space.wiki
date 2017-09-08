@@ -1,6 +1,7 @@
 ### How-To Articles
-* [How to Set-up Dev Tools to Work with Git and Github][1]
-* 
+* [Configuring and Using Git and Github][1]
+* [Configuring and Using Microsoft Visual Studio Code][2]
 ### Troubleshooting
 
 [1]:	Git-and-Github
+[2]:	VSCode
