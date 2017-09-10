@@ -31,19 +31,23 @@ Link | Description
 [GitHub][19] | Integrates Github and its workflows into VS Code
 [gitignore][20] | Add file to .gitignore
 [gitignore][21] | Language support for `.gitignore` files
-[JSON Tools][22] | Tools for manipulating JSON
-[Jupyter][23] | Data Science with Jupyter
-[Kubernetes Support][24] | Code snippets for Kubernetes
-[macros][25] | Brings simple, powerful custom macros support to VS Code
-[Open in GIthub][26] | Jump to a source code line in Github / Bitbucket / Gitlab / VisualStudio.com
-[Project Manager][27] | Easily access and switch between Github projects
-[Python][28] | Linting, debugging, Intellisense, code formatting, refactoring, unit tests, snippets, Data Science, PySpark and more
-[Scala Language Server][29] | A Scala language server based on Ensime
-[Scalafmt][30] | Format Scala code using Scalafmt
-[Settings Sync][31] | Synchronize Settings, Snippets, Themes, File Icons, Launch, Keybindings, Workspaces and Extensions Across Multiple Machines Using GitHub Gist.
-[VS Team Services][32] | Connect to Team Services and Team Foundation Server and support for [Team Foundation Version Control][33]
-[vs-kubernetes][34] | An extension for interacting with the Kubernetes cluster orchestrator 
-[vscode-helm][35] | Chart development tools for Kubernetes Helm
+[Haskero][22] | Haskell IDE (this installs the other Haskell Plugins as dependencies
+[Haskell Phoityne][23] | Phoityne is a GHCi debug viewer
+[Haskell Syntax Highlighting][24] | Adds highlighting support for Haskell 
+[hoogle-vscode][25] | Haskell Hoogle search
+[JSON Tools][26] | Tools for manipulating JSON
+[Jupyter][27] | Data Science with Jupyter
+[Kubernetes Support][28] | Code snippets for Kubernetes
+[macros][29] | Brings simple, powerful custom macros support to VS Code
+[Open in GIthub][30] | Jump to a source code line in Github / Bitbucket / Gitlab / VisualStudio.com
+[Project Manager][31] | Easily access and switch between Github projects
+[Python][32] | Linting, debugging, Intellisense, code formatting, refactoring, unit tests, snippets, Data Science, PySpark and more
+[Scala Language Server][33] | A Scala language server based on Ensime
+[Scalafmt][34] | Format Scala code using Scalafmt
+[Settings Sync][35] | Synchronize Settings, Snippets, Themes, File Icons, Launch, Keybindings, Workspaces and Extensions Across Multiple Machines Using GitHub Gist.
+[VS Team Services][36] | Connect to Team Services and Team Foundation Server and support for [Team Foundation Version Control][37]
+[vs-kubernetes][38] | An extension for interacting with the Kubernetes cluster orchestrator 
+[vscode-helm][39] | Chart development tools for Kubernetes Helm
 
 3. Edit your **Preferences -\> Settings** to include the following (they will be stored in the file `settings.json`:
 	```
@@ -65,7 +69,7 @@ Link | Description
 	        ]
 	    }
 	```
-4. This is the time to [set up VS Code to work with Git and GitHub][36]. As part of this, you need to define in your settings the git binary. As noted in the instructions, that differs between Mac and Windows.
+4. This is the time to [set up VS Code to work with Git and GitHub][40]. As part of this, you need to define in your settings the git binary. As noted in the instructions, that differs between Mac and Windows.
 5. Another setting that differs between Mac and Windows is the terminal integrated shell. On the Mac the default is bash, which is fine, but on Windows you have several options. Choose the one (and only one) you like. The Windows Linux Services’ Bash is a very good option, because then the experience will be most similar across OSes:
 	```
 	// 64-bit cmd if available, otherwise 32-bit
@@ -77,7 +81,7 @@ Link | Description
 	// Bash on Ubuntu (on Windows)
 	"terminal.integrated.shell.windows": "C:\\Windows\\sysnative\\bash.exe"
 	```
-6. In the settings above a macro is defined which allows you to copy code from the edit screen into the terminal. This is particularly nice for testing code snippets in the Python or Ammonite REPL. To make good use of this you can bind the macro to keys in **Preferences-\>Keyboard Shortcuts**. The definition below defines two—`Ctrl-Enter` for copying the text selected and ``Ctrl-\``` for copying the current line. These are added to the file `keybindings.json` (`keybindingsMac.json` on a mac):
+6. In the settings above a macro is defined which allows you to copy code from the edit screen into the terminal. This is particularly nice for testing code snippets in the Python or Ammonite REPL. To make good use of this you can bind the macro to keys in **Preferences-\>Keyboard Shortcuts**. The definition below defines two—`Ctrl-Enter` for copying the text selected and \```Ctrl-\``` for copying the current line. These are added to the file``keybindings.json`(`keybindingsMac.json\` on a mac):
 	```
 	[
 	    {
@@ -95,14 +99,14 @@ Link | Description
 	]
 	```
 7. One extension listed above that is useful for easy setting up VS code on multiple machines is the `Settings Sync`. This allows you to upload your settings to a private Gist and download it to other machines. If you start this process on a Mac, keep in mind you need to edit the Windows savings each time you re-sync. 
-8. To start the sync, open the **Command Palette** (`Function-F1` is quickest way to do that) and choose **Sync: Update/Upload**. The first time you do this it will prompt for your Github `Personal Access Token`which you [need to create][37] when you set up VS Code for Github. If the sync is successful it will show you the `Gist ID`, which you can copy and save. In subsequent update runs, if sync is successful it will show a file `syncSummary.txt` which summarizes what was uploaded. It also contains the `Gist ID`. You can also find that in the VS Settings and of course on Github.
+8. To start the sync, open the **Command Palette** (`Function-F1` is quickest way to do that) and choose **Sync: Update/Upload**. The first time you do this it will prompt for your Github `Personal Access Token`which you [need to create][41] when you set up VS Code for Github. If the sync is successful it will show you the `Gist ID`, which you can copy and save. In subsequent update runs, if sync is successful it will show a file `syncSummary.txt` which summarizes what was uploaded. It also contains the `Gist ID`. You can also find that in the VS Settings and of course on Github.
 9. On other machines open the **Command Palette** and choose **Sync: Download Settings**. You will be prompted for the `Gist ID` you saved from the previous step.
 
 ## Related Links
 
 Link | Description
 ---|---
-[VS Code Doco][38] | Visual Studio Code Documention
+[VS Code Doco][42] | Visual Studio Code Documention
 
 [1]:	https://marketplace.visualstudio.com/items?itemName=artofshell.armsnippet
 [2]:	https://marketplace.visualstudio.com/items?itemName=ms-vscode.azurecli
@@ -125,20 +129,24 @@ Link | Description
 [19]:	https://marketplace.visualstudio.com/items?itemName=KnisterPeter.vscode-github
 [20]:	https://marketplace.visualstudio.com/items?itemName=michelemelluso.gitignore
 [21]:	https://marketplace.visualstudio.com/items?itemName=codezombiech.gitignore
-[22]:	https://marketplace.visualstudio.com/items?itemName=eriklynd.json-tools
-[23]:	https://marketplace.visualstudio.com/items?itemName=donjayamanne.jupyter
-[24]:	https://marketplace.visualstudio.com/items?itemName=ipedrazas.kubernetes-snippets
-[25]:	https://marketplace.visualstudio.com/items?itemName=geddski.macros
-[26]:	https://marketplace.visualstudio.com/items?itemName=ziyasal.vscode-open-in-github
-[27]:	https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager
-[28]:	https://marketplace.visualstudio.com/items?itemName=donjayamanne.python
-[29]:	https://marketplace.visualstudio.com/items?itemName=dragos.scala-lsp
-[30]:	https://marketplace.visualstudio.com/items?itemName=gabro.vscode-scalafmt
-[31]:	https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync
-[32]:	https://marketplace.visualstudio.com/items?itemName=ms-vsts.team
-[33]:	https://github.com/Microsoft/vsts-vscode/blob/master/TFVC_README.md#quick-start
-[34]:	https://marketplace.visualstudio.com/items?itemName=brendandburns.vs-kubernetes
-[35]:	https://marketplace.visualstudio.com/items?itemName=technosophos.vscode-helm
-[36]:	Git-and-Github
-[37]:	Git-and-Github
-[38]:	https://code.visualstudio.com/docs
+[22]:	https://marketplace.visualstudio.com/items?itemName=Vans.haskero
+[23]:	https://marketplace.visualstudio.com/items?itemName=phoityne.phoityne-vscode
+[24]:	https://marketplace.visualstudio.com/items?itemName=justusadam.language-haskell
+[25]:	https://marketplace.visualstudio.com/items?itemName=jcanero.hoogle-vscode
+[26]:	https://marketplace.visualstudio.com/items?itemName=eriklynd.json-tools
+[27]:	https://marketplace.visualstudio.com/items?itemName=donjayamanne.jupyter
+[28]:	https://marketplace.visualstudio.com/items?itemName=ipedrazas.kubernetes-snippets
+[29]:	https://marketplace.visualstudio.com/items?itemName=geddski.macros
+[30]:	https://marketplace.visualstudio.com/items?itemName=ziyasal.vscode-open-in-github
+[31]:	https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager
+[32]:	https://marketplace.visualstudio.com/items?itemName=donjayamanne.python
+[33]:	https://marketplace.visualstudio.com/items?itemName=dragos.scala-lsp
+[34]:	https://marketplace.visualstudio.com/items?itemName=gabro.vscode-scalafmt
+[35]:	https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync
+[36]:	https://marketplace.visualstudio.com/items?itemName=ms-vsts.team
+[37]:	https://github.com/Microsoft/vsts-vscode/blob/master/TFVC_README.md#quick-start
+[38]:	https://marketplace.visualstudio.com/items?itemName=brendandburns.vs-kubernetes
+[39]:	https://marketplace.visualstudio.com/items?itemName=technosophos.vscode-helm
+[40]:	Git-and-Github
+[41]:	Git-and-Github
+[42]:	https://code.visualstudio.com/docs

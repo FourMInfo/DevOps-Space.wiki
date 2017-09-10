@@ -40,6 +40,9 @@ _**Setting Up Git for Visual Studio Code**_
 3. In VS Code, install the _Visual Studio Github Support_ extension. Then from the menu choose **View → Command Palette** and then choose the command _Github: Set Personal Access Token_. Paste in the token you copied in previous step.
 4. You will also need this token to set up the VS Sync Settings extension.
 
+**Setting Up Github for Visual Studio**
+
+** Setting up Github for **
 ## Related Links
 
 Link | Description
