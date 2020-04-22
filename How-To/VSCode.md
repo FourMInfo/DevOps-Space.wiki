@@ -12,14 +12,17 @@ _How to Configure VS Code Post-Installation_
 Link | Description
 ---|---
 [armsnippet][1] | Microsoft Azure Resource Manager (ARM) JSON Template snippets
-[Azure CLI Tools][2] | Scrapbooks for developing and running commands with the Azure CLI
-[Azure Data Lake Tools][3] | Tools for developing U-SQL projects against [Microsoft Azure Data Lake][4]
-[Azure Event Hub Explorer][5] | Azure Event Hub Management
-[Azure Functions Tool][6] | Javascript and Typescript Snippets & JSON Intellisense
+[Anaconda][43] | Microsoft Anaconda Extension Pack
+[Azure App Service][44] | Azure App Service
+[Azure CLI Tools][2] | Tools for developing and running commands of the Azure CLI
+[Azure Cosmos DB][3] | CosmosDB
+[Azure Data Lake Tools][4] | Tools for developing U-SQL projects against Microsoft Azure Data Lake
+[Azure Dev Spaces][5] | Azure Event Hub Management
+[Azure Functions][6] | Azure Functions
 [Azure IoT Toolkit][7] | Interact with Azure IoT Hub, IoT Device Management, IoT Hub Code Snippets
 [Azure Resource Manager Snippets][8] | Template language support for Azure Resource Manager JSON files
 [Azure Resource Manager Tools][9] | Template language support for Azure Resource Manager JSON files
-[Azure Storage Utility][10] | Generates Shared Access Signature for Azure Storage URI
+[Azure Storage][10] |  Azure Storage
 [Azure Tools for VS Code][11] | Convenient features for Microsoft Azure developers
 [AzureAutomation][12] | Work locally, against Azure Automation subscription
 [C/C++][13] | Complete C/C++ language support, including code editing and debugging
@@ -110,14 +113,14 @@ Link | Description
 
 [1]:	https://marketplace.visualstudio.com/items?itemName=artofshell.armsnippet
 [2]:	https://marketplace.visualstudio.com/items?itemName=ms-vscode.azurecli
-[3]:	https://marketplace.visualstudio.com/items?itemName=usqlextpublisher.usql-vscode-ext
-[4]:	https://azure.microsoft.com/en-us/solutions/data-lake/
-[5]:	https://marketplace.visualstudio.com/items?itemName=Summer.azure-event-hub-explorer
-[6]:	https://marketplace.visualstudio.com/items?itemName=johnpapa.azure-functions-tools
+[3]:	https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-cosmosdb
+[4]:	https://marketplace.visualstudio.com/items?itemName=usqlextpublisher.usql-vscode-ext
+[5]:	https://marketplace.visualstudio.com/items?itemName=azuredevspaces.azds
+[6]:	https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions
 [7]:	https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit
 [8]:	https://marketplace.visualstudio.com/items?itemName=samcogan.arm-snippets
 [9]:	https://marketplace.visualstudio.com/items?itemName=msazurermtools.azurerm-vscode-tools
-[10]:	https://marketplace.visualstudio.com/items?itemName=Compulim.vscode-azure-storage-utility
+[10]:	https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurestorage
 [11]:	https://marketplace.visualstudio.com/items?itemName=bradygaster.azuretoolsforvscode
 [12]:	https://marketplace.visualstudio.com/items?itemName=AwesomeAutomationTeam.azureautomation
 [13]:	https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
@@ -150,3 +153,5 @@ Link | Description
 [40]:	Git-and-Github
 [41]:	Git-and-Github
 [42]:	https://code.visualstudio.com/docs
+[43]:   https://marketplace.visualstudio.com/items?itemName=ms-python.anaconda-extension-pack
+[44]:   https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azureappservice
